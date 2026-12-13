@@ -54,6 +54,10 @@ Self-hosted **Learning OS** and Senior Engineering handbook combining a modular 
 | **AI & Automation** | ![LLM Workflows](https://img.shields.io/badge/LLM_Workflows-161b22?style=flat-square&labelColor=161b22) ![RAG & Qdrant](https://img.shields.io/badge/RAG_%26_Qdrant-161b22?style=flat-square&labelColor=161b22) ![MCP Servers](https://img.shields.io/badge/MCP_Servers-161b22?style=flat-square&labelColor=161b22) ![Background Workers](https://img.shields.io/badge/Background_Workers-161b22?style=flat-square&labelColor=161b22) ![Playwright](https://img.shields.io/badge/Playwright-161b22?style=flat-square&logo=playwright&logoColor=FACC15) |
 | **DevOps & Frontend** | ![AWS](https://img.shields.io/badge/AWS-161b22?style=flat-square&logo=amazonwebservices&logoColor=FACC15) ![Docker](https://img.shields.io/badge/Docker-161b22?style=flat-square&logo=docker&logoColor=FACC15) ![DDEV](https://img.shields.io/badge/DDEV-161b22?style=flat-square&logo=ddev&logoColor=FACC15) ![Nginx](https://img.shields.io/badge/Nginx-161b22?style=flat-square&logo=nginx&logoColor=FACC15) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-161b22?style=flat-square&logo=githubactions&logoColor=FACC15) ![TypeScript](https://img.shields.io/badge/TypeScript-161b22?style=flat-square&logo=typescript&logoColor=FACC15) ![Vue 3](https://img.shields.io/badge/Vue_3-161b22?style=flat-square&logo=vuedotjs&logoColor=FACC15) ![Nuxt 3](https://img.shields.io/badge/Nuxt_3-161b22?style=flat-square&logo=nuxtdotjs&logoColor=FACC15) ![Next.js](https://img.shields.io/badge/Next.js-161b22?style=flat-square&logo=nextdotjs&logoColor=FACC15) |
 
+### Contact
+
+[![Email](https://img.shields.io/badge/chajii.oussama15%40gmail.com-161b22?style=flat-square&logo=gmail&logoColor=FACC15)](mailto:chajii.oussama15@gmail.com)
+
 <div align="center">
   <img src="./assets/zenitsu-divider.svg" alt="" width="100%" />
 </div>
