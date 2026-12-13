@@ -35,6 +35,15 @@ Multilingual AI form assistant bridging language barriers by separating `sourceL
 
 `TypeScript` · `Python` · `FastAPI` · `Next.js` · `Docker` · `LLM`
 
+<br/>
+
+#### [senior-engineering-handbook](https://github.com/oussama-chajii/senior-engineering-handbook)
+Self-hosted **Learning OS** and Senior Engineering handbook combining a modular zero-dependency Node.js web app, multi-CLI AI Study Room (Claude & Antigravity), and live Udemy progress sync.
+- Multi-CLI Strategy/Adapter runner with ultra-low-token `--safe-mode`, shared 0-token disk cache, ETag `304` polling, and live token/quota analytics
+- Bidirectional Firefox WebExtension for automatic Udemy lecture sync, Obsidian Vault export, and 26 automated backend/bundle tests
+
+`Node.js` · `JavaScript (ESM)` · `Claude CLI` · `Antigravity CLI` · `Firefox WebExtension` · `Obsidian`
+
 ---
 
 ### Tech Stack
