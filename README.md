@@ -10,6 +10,15 @@ Backend and AI engineer focused on reliable APIs, Dockerized infrastructure, MCP
 
 ### Selected Work
 
+#### [Vislore](https://vislore.app) — [vislore.app](https://vislore.app)
+Interactive visual learning platform combining structured community roadmaps, live SVG simulations, visual diagrams, flashcards, and active-recall quizzes.
+- Zero-dependency Node.js ESM backend with PostgreSQL (Supabase) sync, OAuth, Remote MCP server, and local CLI bridge
+- Deterministic interactive simulations, A2UI component rendering, and BYOK/local AI course generation
+
+`Node.js` · `PostgreSQL` · `SVG` · `MCP` · `OAuth`
+
+<br/>
+
 #### [etsy-automation](https://github.com/oussama-chajii/etsy-automation)
 End-to-end AI and workflow automation pipeline for print-on-demand: market scoring, AI asset generation, print-ready image processing, and listing preparation.
 - FastAPI backend paired with asynchronous background workers and PostgreSQL persistence
