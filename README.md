@@ -46,7 +46,7 @@ Multilingual AI form assistant bridging language barriers by separating `sourceL
 
 <br/>
 
-#### [senior-engineering-handbook](https://github.com/oussama-chajii/senior-engineering-handbook)
+#### [senior-engineering-handbook](https://github.com/oussama-chajii/senior-engineering-handbook) — Evolved into [Vislore](https://vislore.app)
 Self-hosted **Learning OS** and Senior Engineering handbook combining a modular zero-dependency Node.js web app, multi-CLI AI Study Room (Claude & Antigravity), and live Udemy progress sync.
 - Multi-CLI Strategy/Adapter runner with ultra-low-token `--safe-mode`, shared 0-token disk cache, ETag `304` polling, and live token/quota analytics
 - Bidirectional Firefox WebExtension for automatic Udemy lecture sync, Obsidian Vault export, and 26 automated backend/bundle tests
@@ -65,7 +65,7 @@ Self-hosted **Learning OS** and Senior Engineering handbook combining a modular 
 
 ### Contact
 
-[![Email](https://img.shields.io/badge/chajii.oussama15%40gmail.com-161b22?style=flat-square&logo=gmail&logoColor=FACC15)](mailto:chajii.oussama15@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-oussama--chajii-161b22?style=flat-square&logo=linkedin&logoColor=FACC15)](https://www.linkedin.com/in/oussama-chajii/) [![Email](https://img.shields.io/badge/chajii.oussama15%40gmail.com-161b22?style=flat-square&logo=gmail&logoColor=FACC15)](mailto:chajii.oussama15@gmail.com)
 
 <div align="center">
   <img src="./assets/zenitsu-divider.svg" alt="" width="100%" />
